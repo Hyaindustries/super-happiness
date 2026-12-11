@@ -1,0 +1,5 @@
+version: 2.1
+jobs:
+  check:
+    docker: [{image: cimg/node:current}]
+    steps: [checkout, run: echo ok]

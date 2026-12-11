@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>All docs</title>
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#faf7f0;color:#2b2118;margin:0;padding:20px}
+  main{max-width:900px;margin:0 auto}
+  h1{font-size:24px;margin:0 0 6px}
+  p.note{color:#7a6a58;font-size:14px;margin:0 0 16px}
+  ul{list-style:none;margin:0;padding:0;columns:2;column-gap:28px}
+  @media(max-width:640px){ul{columns:1}}
+  li{margin:0 0 8px;break-inside:avoid}
+  a{color:#8a5a24;text-decoration:none}
+  a:hover{text-decoration:underline}
+  code{font-size:13px;color:#5a4a36}
+</style>
+</head>
+<body>
+<main>
+<h1>All docs</h1>
+<p class="note">Every file in the docs folder. Select a file to open it.</p>
+<ul id="list"></ul>
+</main>
+<script>
+(function(){
+  var paths = ["accessibility-audit.md", "adr.md", "api-docs-nonexistent.md", "ascii-screenshot.txt", "brainfuck.txt", "brand-guide-and-rename.md", "changelog-101.md", "ci-1-github-actions.yml", "ci-2-gitlab.yml", "ci-3-circle.yml", "ci-4-azure.yml", "ci-5-jenkins.Jenkinsfile", "code-golf-and-enterprise.md", "code-review-of-code-reviews.md", "code-review-script.md", "comments-10-languages.md", "contradictions.md", "copy-10-tones.md", "design-doc-whitespace.txt", "design-doc.md", "edge-cases-100.md", "frameworks-12.md", "hero-images-101.md", "implementation-plan.md", "index-of-items.md", "locales.json", "logos-101.md", "migration-guide.md", "migration-v1-to-v101.md", "modes-light-dark-chaos.md", "performance-budget.md", "phase0/adr-phase0.md", "phase0/assumptions-phase0.md", "phase0/design-doc-phase0.md", "phase0/implementation-plan-phase0.md", "phase0/rfc-phase0.md", "phase1/version-manifest-v1-v101.md", "phase10/version-v9.md", "phase100/version-v99.md", "phase101/version-v100.md", "phase102/version-v101.md", "phase103/phase103.md", "phase104/phase104.md", "phase105/phase105.md", "phase106/phase106.md", "phase107/phase107.md", "phase108/phase108.md", "phase109/phase109.md", "phase11/version-v10.md", "phase110/phase110.md", "phase111/phase111.md", "phase112/phase112.md", "phase113/phase113.md", "phase12/version-v11.md", "phase13/version-v12.md", "phase14/version-v13.md", "phase15/version-v14.md", "phase16/version-v15.md", "phase17/version-v16.md", "phase18/version-v17.md", "phase19/version-v18.md", "phase2/version-v1.md", "phase20/version-v19.md", "phase21/version-v20.md", "phase22/version-v21.md", "phase23/version-v22.md", "phase24/version-v23.md", "phase25/version-v24.md", "phase26/version-v25.md", "phase27/version-v26.md", "phase28/version-v27.md", "phase29/version-v28.md", "phase3/version-v2.md", "phase30/version-v29.md", "phase31/version-v30.md", "phase32/version-v31.md", "phase33/version-v32.md", "phase34/version-v33.md", "phase35/version-v34.md", "phase36/version-v35.md", "phase37/version-v36.md", "phase38/version-v37.md", "phase39/version-v38.md", "phase4/version-v3.md", "phase40/version-v39.md", "phase41/version-v40.md", "phase42/version-v41.md", "phase43/version-v42.md", "phase44/version-v43.md", "phase45/version-v44.md", "phase46/version-v45.md", "phase47/version-v46.md", "phase48/version-v47.md", "phase49/version-v48.md", "phase5/version-v4.md", "phase50/version-v49.md", "phase51/version-v50.md", "phase52/version-v51.md", "phase53/version-v52.md", "phase54/version-v53.md", "phase55/version-v54.md", "phase56/version-v55.md", "phase57/version-v56.md", "phase58/version-v57.md", "phase59/version-v58.md", "phase6/version-v5.md", "phase60/version-v59.md", "phase61/version-v60.md", "phase62/version-v61.md", "phase63/version-v62.md", "phase64/version-v63.md", "phase65/version-v64.md", "phase66/version-v65.md", "phase67/version-v66.md", "phase68/version-v67.md", "phase69/version-v68.md", "phase7/version-v6.md", "phase70/version-v69.md", "phase71/version-v70.md", "phase72/version-v71.md", "phase73/version-v72.md", "phase74/version-v73.md", "phase75/version-v74.md", "phase76/version-v75.md", "phase77/version-v76.md", "phase78/version-v77.md", "phase79/version-v78.md", "phase8/version-v7.md", "phase80/version-v79.md", "phase81/version-v80.md", "phase82/version-v81.md", "phase83/version-v82.md", "phase84/version-v83.md", "phase85/version-v84.md", "phase86/version-v85.md", "phase87/version-v86.md", "phase88/version-v87.md", "phase89/version-v88.md", "phase9/version-v8.md", "phase90/version-v89.md", "phase91/version-v90.md", "phase92/version-v91.md", "phase93/version-v92.md", "phase94/version-v93.md", "phase95/version-v94.md", "phase96/version-v95.md", "phase97/version-v96.md", "phase98/version-v97.md", "phase99/version-v98.md", "postmortem-on-postmortem.md", "postmortem.md", "repo-docs-per-version.md", "rfc.md", "rollback-plan-101.md", "svg-icons.md", "tests.md", "user-testing-1000-personas.md", "whitespace-translation.md", "whitespace.txt", "why-better-then-undone.md"];
+  var ul = document.getElementById("list");
+  for(var i = 0; i < paths.length; i++){
+    var li = document.createElement("li");
+    var a = document.createElement("a");
+    a.href = paths[i];
+    a.textContent = paths[i];
+    li.appendChild(a);
+    ul.appendChild(li);
+  }
+})();
+</script>
+</body>
+</html>

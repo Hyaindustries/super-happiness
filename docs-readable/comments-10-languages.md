@@ -1,0 +1,11 @@
+# Comments in 10 languages
+- EN: Click to bake cookies.
+- ES: Haz clic para hornear galletas.
+- FR: Cliquez pour cuire des cookies.
+- DE: Klicken, um Kekse zu backen.
+- IT: Clicca per infornare biscotti.
+- PT: Clique para assar biscoitos.
+- NL: Klik om koekjes te bakken.
+- TR: Kurabiye pişirmek için tıkla.
+- JA: クッキーを焼くにはクリックしてください。
+- ZH: 点击烘焙饼干。

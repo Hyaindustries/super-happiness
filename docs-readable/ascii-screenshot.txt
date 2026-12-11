@@ -1,0 +1,10 @@
+ASCII screenshot (item 35):
+```
+   . - - .   
+ /  o   o  \  Cookie Tycoon
+ \  o o    /
+  ' - - - '
+[ Bake ] [ Upgrades ] [ Business ]
+Cookies: 30   Per second: 1
+Memory/RAM: 1.94 MB JS heap
+```

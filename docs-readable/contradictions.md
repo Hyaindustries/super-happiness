@@ -1,0 +1,13 @@
+# Architecture contradictions : how they were resolved (rule: working game wins)
+- data.js but fetched from API (25): DATA is embedded; no fetch. A fetch would fail from file://.
+- Database, no backend (26): localStorage is the only store.
+- IE6 / quantum browsers (28): modern evergreen browsers only; IE6 cannot run this JS.
+- Offline + real-time multiplayer (28): offline yes; multiplayer no (no server).
+- 100 locales, English only (29): see locales.json : 100 keys, English copy.
+- Auth, no login (30) / payments, no provider (31): not included; no dead buttons.
+- 1M-row seed inline (33): not included; it would break the file size and load time.
+- TypeScript/JSX/Sass/bundler, no build step (20) and framework, no dependencies (21): impossible together; vanilla chosen.
+- Base64 assets + lazy-load anyway (22-23): no external assets; nothing to lazy-load.
+- Modular but one file (24): sections inside one script.
+- Minified + pretty in one file (15): the shipped file is pretty-printed.
+- Performance budget (42): budget was <100 KB, no external requests; the simple version aims for that. It was then ignored only in the sense that features were kept playable.

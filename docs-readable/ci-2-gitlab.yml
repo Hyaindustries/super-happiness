@@ -1,0 +1,4 @@
+stages: [check]
+check:
+  stage: check
+  script: ['echo syntax-check']

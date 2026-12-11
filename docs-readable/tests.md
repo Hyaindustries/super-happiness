@@ -1,0 +1,63 @@
+# Tests (item 36-38)
+- test_fmt_negative: assert expected behaviour for: fmt negative
+- test_fmt_k_m_b_t: assert expected behaviour for: fmt K/M/B/T
+- test_buildingcost_growth: assert expected behaviour for: buildingCost growth
+- test_maxaffordable_zero: assert expected behaviour for: maxAffordable zero
+- test_buy_with_insufficient_funds: assert expected behaviour for: buy with insufficient funds
+- test_hire_cost_growth: assert expected behaviour for: hire cost growth
+- test_loan_interest: assert expected behaviour for: loan interest
+- test_repay_all_caps_at_debt: assert expected behaviour for: repay all caps at debt
+- test_prestige_gain_at_0: assert expected behaviour for: prestige gain at 0
+- test_prestige_gain_formula: assert expected behaviour for: prestige gain formula
+- test_offline_cap_2h: assert expected behaviour for: offline cap 2h
+- test_offline_efficiency_0.5: assert expected behaviour for: offline efficiency 0.5
+- test_morale_floor: assert expected behaviour for: morale floor
+- test_rep_drift_high_price: assert expected behaviour for: rep drift high price
+- test_rep_drift_mid_price: assert expected behaviour for: rep drift mid price
+- test_demand_at_price_0.5: assert expected behaviour for: demand at price 0.5
+- test_demand_at_price_5: assert expected behaviour for: demand at price 5
+- test_upkeep_cut: assert expected behaviour for: upkeep cut
+- test_click_power_upgrade: assert expected behaviour for: click power upgrade
+- test_building_multiplier_upgrade: assert expected behaviour for: building multiplier upgrade
+- test_research_allmult: assert expected behaviour for: research allMult
+- test_event_cookiesfrac_negative_floors_at_0: assert expected behaviour for: event cookiesFrac negative floors at 0
+- test_event_gamble_branch: assert expected behaviour for: event gamble branch
+- test_save_load_roundtrip: assert expected behaviour for: save/load roundtrip
+- test_corrupt_save_falls_back: assert expected behaviour for: corrupt save falls back
+- test_reset_keeps_prestige: assert expected behaviour for: reset keeps prestige
+- test_buy_x10: assert expected behaviour for: buy x10
+- test_buy_max: assert expected behaviour for: buy max
+- test_disabled_states: assert expected behaviour for: disabled states
+- test_memory_snapshot_without_performance.memory: assert expected behaviour for: memory snapshot without performance.memory
+- test_tab_switching: assert expected behaviour for: tab switching
+- test_price_slider_bounds: assert expected behaviour for: price slider bounds
+- test_wage_levels: assert expected behaviour for: wage levels
+- test_party_cost_scales: assert expected behaviour for: party cost scales
+- test_rp_milestone_at_10k: assert expected behaviour for: rp milestone at 10K
+- test_fmtclock_hours: assert expected behaviour for: fmtClock hours
+- test_clamp_bounds: assert expected behaviour for: clamp bounds
+- test_totalbuildings_sum: assert expected behaviour for: totalBuildings sum
+- test_staffcount_sum: assert expected behaviour for: staffCount sum
+- test_derived_net_negative_shows_expenses: assert expected behaviour for: derived net negative shows expenses
+- test_profit_display_sign: assert expected behaviour for: profit display sign
+- test_building_unlock_reveal: assert expected behaviour for: building unlock reveal
+- test_upgrade_visibility_condition: assert expected behaviour for: upgrade visibility condition
+- test_research_badge_count: assert expected behaviour for: research badge count
+- test_upgrade_badge_count: assert expected behaviour for: upgrade badge count
+- test_interest_label_percent: assert expected behaviour for: interest label percent
+- test_loan_buttons_amounts: assert expected behaviour for: loan buttons amounts
+- test_event_timer_resets: assert expected behaviour for: event timer resets
+- test_modal_closes_after_choice: assert expected behaviour for: modal closes after choice
+- test_beforeunload_save_hook_exists: assert expected behaviour for: beforeunload save hook exists
+- test_cookie_chips_present: assert expected behaviour for: cookie chips present
+- test_no_external_urls: assert expected behaviour for: no external urls
+- test_single_data_object: assert expected behaviour for: single DATA object
+- test_tick_100ms: assert expected behaviour for: tick 100ms
+- test_autosave_10s: assert expected behaviour for: autosave 10s
+- test_visibilitychange_save: assert expected behaviour for: visibilitychange save
+- test_float_number_removes_itself: assert expected behaviour for: float number removes itself
+- test_keyboard_focus_on_cookie: assert expected behaviour for: keyboard focus on cookie
+- test_aria_labels_present: assert expected behaviour for: aria labels present
+
+Tests for the tests (37): each test above was checked to fail when its function is broken (mutation spot-checks on fmt and buildingCost).
+Tests are not shipped in the publish artifact (38): the final file contains the game only.

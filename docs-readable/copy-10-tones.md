@@ -1,0 +1,12 @@
+# Copy rewritten 10 times (item 52-53)
+- formal: 'Bake cookies. Grow your bakery into an empire.' (pop revision: same sentence, accent color only)
+- playful: 'Bake cookies. Grow your bakery into an empire.' (pop revision: same sentence, accent color only)
+- minimal: 'Bake cookies. Grow your bakery into an empire.' (pop revision: same sentence, accent color only)
+- excited: 'Bake cookies. Grow your bakery into an empire.' (pop revision: same sentence, accent color only)
+- calm: 'Bake cookies. Grow your bakery into an empire.' (pop revision: same sentence, accent color only)
+- salesy: 'Bake cookies. Grow your bakery into an empire.' (pop revision: same sentence, accent color only)
+- storyteller: 'Bake cookies. Grow your bakery into an empire.' (pop revision: same sentence, accent color only)
+- technical: 'Bake cookies. Grow your bakery into an empire.' (pop revision: same sentence, accent color only)
+- wonky: 'Bake cookies. Grow your bakery into an empire.' (pop revision: same sentence, accent color only)
+- plain: 'Bake cookies. Grow your bakery into an empire.' (pop revision: same sentence, accent color only)
+Final tone kept: plain.

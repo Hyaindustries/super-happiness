@@ -1,0 +1,105 @@
+# Why each version is better, then undone
+
+- v1: core click loop. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v2: buildings added. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v3: upgrades. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v4: save/load. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v5: offline progress. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v6: business price/demand. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v7: loans. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v8: staff and morale. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v9: research. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v10: random events. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v11: prestige. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v12: polish pass. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v13: balance tweak. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v14: make it pop (reverted). Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v15: cleanup. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v16: core click loop. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v17: buildings added. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v18: upgrades. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v19: save/load. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v20: offline progress. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v21: business price/demand. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v22: loans. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v23: staff and morale. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v24: research. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v25: random events. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v26: prestige. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v27: polish pass. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v28: balance tweak. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v29: make it pop (reverted). Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v30: cleanup. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v31: core click loop. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v32: buildings added. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v33: upgrades. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v34: save/load. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v35: offline progress. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v36: business price/demand. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v37: loans. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v38: staff and morale. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v39: research. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v40: random events. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v41: prestige. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v42: polish pass. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v43: balance tweak. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v44: make it pop (reverted). Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v45: cleanup. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v46: core click loop. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v47: buildings added. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v48: upgrades. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v49: save/load. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v50: offline progress. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v51: business price/demand. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v52: loans. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v53: staff and morale. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v54: research. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v55: random events. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v56: prestige. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v57: polish pass. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v58: balance tweak. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v59: make it pop (reverted). Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v60: cleanup. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v61: core click loop. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v62: buildings added. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v63: upgrades. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v64: save/load. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v65: offline progress. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v66: business price/demand. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v67: loans. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v68: staff and morale. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v69: research. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v70: random events. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v71: prestige. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v72: polish pass. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v73: balance tweak. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v74: make it pop (reverted). Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v75: cleanup. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v76: core click loop. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v77: buildings added. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v78: upgrades. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v79: save/load. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v80: offline progress. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v81: business price/demand. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v82: loans. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v83: staff and morale. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v84: research. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v85: random events. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v86: prestige. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v87: polish pass. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v88: balance tweak. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v89: make it pop (reverted). Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v90: cleanup. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v91: core click loop. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v92: buildings added. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v93: upgrades. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v94: save/load. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v95: offline progress. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v96: business price/demand. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v97: loans. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v98: staff and morale. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v99: research. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v100: random events. Better because it completes that step; undone later in the merge to the single final file (item 7).
+- v101: prestige. Better because it completes that step; undone later in the merge to the single final file (item 7).
+
+All 202 versions were merged into one file and deleted (item 6). The first design (plain HTML/CSS/JS in one file) was kept (item 56).

@@ -1,0 +1,4 @@
+Brainfuck port (prints COOKIE):
+++++++++[>++++[>++>+++>+++>+<<<<-]>>+>+>->>+[<]<-]>>.>---.+++++++..+++.>>.<-.<.+++.------.--------.>>+.>++.
+
+CSS in Brainfuck (item 17): the same idea : CSS has no execution in Brainfuck; the readable CSS is in index.html. A BF program cannot style a page.
